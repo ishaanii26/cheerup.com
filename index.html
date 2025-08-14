@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cheerup.co</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-color: #ffe6f0;
+            font-family: 'Nunito', sans-serif;
+            color: #555;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            text-align: center;
+        }
+        h1 {
+            font-size: 1.5rem;
+            font-weight: 400;
+            margin-bottom: 20px;
+            text-transform: lowercase;
+        }
+        #quote-box {
+            background-color: white;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0px 4px 20px rgba(0,0,0,0.1);
+            max-width: 500px;
+            font-size: 1.2rem;
+            line-height: 1.6;
+        }
+        button {
+            margin-top: 20px;
+            padding: 10px 20px;
+            border: none;
+            background-color: #ff99bb;
+            color: white;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: 0.3s;
+        }
+        button:hover {
+            background-color: #ff77aa;
+        }
+    </style>
+</head>
+<body>
+    <h1>click to brighten up your day❤️</h1>
+    <div id="quote-box">Click the button for a sweet quote ✨</div>
+    <button onclick="newQuote()">new quote</button>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+    <script>
+        const quotes = [
+            "bloom where you are planted.",
+            "some days you just have to create your own sunshine.",
+            "be gentle with yourself, you’re doing the best you can.",
+            "let the little things take up the biggest space in your heart.",
+            "wherever life plants you, bloom with grace.",
+            "do more of what makes you forget to check your phone.",
+            "inhale confidence, exhale doubt.",
+            "you glow differently when you’re actually happy.",
+            "collect beautiful moments, not things.",
+            "life isn’t perfect, but your outfit can be.",
+            "stop waiting for the perfect moment, it’s now.",
+            "your vibe attracts your tribe.",
+            "kindness never goes out of style.",
+            "if it costs you your peace, it’s too expensive.",
+            "you are the art.",
+            "radiate positivity.",
+            "trust the magic of new beginnings.",
+            "don’t adapt to the energy in the room, influence it.",
+            "soft heart, strong mind.",
+            "the moon is a reminder that we can shine even in darkness.",
+            "choose people who choose you.",
+            "stay close to people who feel like sunlight.",
+            "you are enough.",
+            "no rain, no flowers.",
+            "don’t be eye candy, be soul food.",
+            "chase dreams, not people.",
+            "breathe. you’re going to be okay.",
+            "the best time for new beginnings is now.",
+            "sometimes self-care is doing nothing.",
+            "progress, not perfection.",
+            "take it day by day.",
+            "be a voice, not an echo.",
+            "turn the pain into power.",
+            "find joy in the ordinary.",
+            "small steps every day.",
+            "gratitude turns what we have into enough.",
+            "don’t wait for opportunity, create it.",
+            "trust the process.",
+            "collect moments, not regrets.",
+            "stay soft, it looks good on you.",
+            "energy flows where attention goes.",
+            "you can’t pour from an empty cup.",
+            "dream without fear, love without limits.",
+            "good things take time.",
+            "it’s okay to outgrow people.",
+            "start where you are.",
+            "remember why you started.",
+            "spread love everywhere you go.",
+            "keep shining.",
+            "this too shall pass.",
+            "love more, worry less.",
+            "don’t forget to smile today.",
+            "sometimes the smallest step changes your life.",
+            "make yourself a priority.",
+            "do it with passion or not at all.",
+            "keep going, you’re getting there.",
+            "stay wild, moon child.",
+            "be the energy you want to attract.",
+            "there’s beauty in simplicity.",
+            "your future needs you, not your past.",
+            "let it be.",
+            "slow down and enjoy the moment.",
+            "happiness looks good on you.",
+            "your smile is your superpower.",
+            "more sunsets, less Netflix.",
+            "kind heart, fierce mind, brave spirit.",
+            "start each day with a grateful heart.",
+            "seek magic every day.",
+            "believe you can and you’re halfway there.",
+            "don’t be afraid to sparkle.",
+            "listen to your heart.",
+            "see the good in all things.",
+            "love the life you live.",
+            "you are golden.",
+            "smiles are contagious.",
+            "turn can’ts into cans.",
+            "focus on the good.",
+            "you matter.",
+            "life is short, buy the flowers.",
+            "good vibes only.",
+            "stop overthinking, you’re doing fine.",
+            "look for the rainbow after the rain.",
+            "let your light shine.",
+            "embrace the journey.",
+            "nothing changes if nothing changes.",
+            "do small things with great love.",
+            "choose happiness daily.",
+            "take a deep breath and start again.",
+            "leave a little sparkle wherever you go.",
+            "enjoy the little things.",
+            "you are stronger than you think.",
+            "dream big, start small.",
+            "find your wild.",
+            "stay humble, work hard, be kind.",
+            "shine bright.",
+            "keep your head up, gorgeous.",
+            "make today amazing.",
+            "it’s a good day to have a good day."
+        ];
+
+        function newQuote() {
+            const randomIndex = Math.floor(Math.random() * quotes.length);
+            document.getElementById('quote-box').innerText = quotes[randomIndex];
+            confetti({
+                particleCount: 100,
+                spread: 70,
+                origin: { y: 0.6 }
+            });
+        }
+    </script>
+</body>
+</html>
